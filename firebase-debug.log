@@ -1,0 +1,85 @@
+[debug] [2026-01-31T14:29:56.616Z] ----------------------------------------------------------------------
+[debug] [2026-01-31T14:29:56.620Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\VENKAT\EDu\node_modules\firebase-tools\lib\bin\firebase.js login --no-localhost
+[debug] [2026-01-31T14:29:56.620Z] CLI Version:   15.5.1
+[debug] [2026-01-31T14:29:56.621Z] Platform:      win32
+[debug] [2026-01-31T14:29:56.621Z] Node Version:  v24.13.0
+[debug] [2026-01-31T14:29:56.621Z] Time:          Sat Jan 31 2026 19:59:56 GMT+0530 (India Standard Time)
+[debug] [2026-01-31T14:29:56.621Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-01-31T14:29:56.624Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[debug] [2026-01-31T14:29:57.224Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-01-31T14:29:57.225Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[debug] [2026-01-31T14:30:10.421Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-01-31T14:30:10.421Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"3e20e8a0-8631-4186-945e-00c4cd927db9"}
+[debug] [2026-01-31T14:30:10.852Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-01-31T14:30:10.852Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"-pf-Vnw4nOwwnOMkXQG6mH6Kq-14Dz_B0TWKhdLnO4E"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    3E20E
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=GFTv801ya_FYJTIjp6gBaad_RPnQySU7-IHH1zv7YWo&session=3e20e8a0-8631-4186-945e-00c4cd927db9&attest=-pf-Vnw4nOwwnOMkXQG6mH6Kq-14Dz_B0TWKhdLnO4E
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
+[debug] [2026-01-31T14:30:31.429Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\VENKAT\EDu\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:508:28)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1327:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:284:20)
+    at ReadStream.emit (node:events:520:35)
+    at emitKeys (node:internal/readline/utils:371:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+    at ReadStream.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-01-31T14:30:39.349Z] ----------------------------------------------------------------------
+[debug] [2026-01-31T14:30:39.353Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\VENKAT\EDu\node_modules\firebase-tools\lib\bin\firebase.js login --no-localhost
+[debug] [2026-01-31T14:30:39.354Z] CLI Version:   15.5.1
+[debug] [2026-01-31T14:30:39.354Z] Platform:      win32
+[debug] [2026-01-31T14:30:39.354Z] Node Version:  v24.13.0
+[debug] [2026-01-31T14:30:39.354Z] Time:          Sat Jan 31 2026 20:00:39 GMT+0530 (India Standard Time)
+[debug] [2026-01-31T14:30:39.354Z] ----------------------------------------------------------------------
+[debug] 
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[debug] [2026-01-31T14:30:46.372Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-01-31T14:30:46.373Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"effc2de0-8b56-4699-b023-b66d9b4ed4cc"}
+[debug] [2026-01-31T14:30:46.894Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-01-31T14:30:46.894Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"aMPGIYfzLEXrtD5Zv4Zv2uwLHn8PQR9IFT_ZfPfUnQ0"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    EFFC2
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=ogvEGV2PPXpLSg0R8RGJaOOt1hsBsoHVwuWFazYI-Nk&session=effc2de0-8b56-4699-b023-b66d9b4ed4cc&attest=aMPGIYfzLEXrtD5Zv4Zv2uwLHn8PQR9IFT_ZfPfUnQ0
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
+[debug] [2026-01-31T14:31:11.852Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\VENKAT\EDu\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:508:28)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1327:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:284:20)
+    at ReadStream.emit (node:events:520:35)
+    at emitKeys (node:internal/readline/utils:371:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+    at ReadStream.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+[error] 
+[error] Error: An unexpected error has occurred.
